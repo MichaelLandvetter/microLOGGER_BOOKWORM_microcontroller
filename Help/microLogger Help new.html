@@ -1,0 +1,432 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 6.1.5.2 (Linux)"/>
+	<meta name="created" content="2021-02-18T15:28:07.193417075"/>
+	<meta name="changed" content="2021-08-29T12:34:56.606788586"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin-left: 0.79in; margin-right: 0.39in; margin-top: 0.39in; margin-bottom: 0.39in }
+		p { margin-left: 0.1in; margin-right: 0.1in; margin-bottom: 0.1in; background: transparent; line-height: 115%; background: transparent }
+		p.western { font-family: "Piboto Light"; font-weight: normal }
+		h1 { margin-left: 0.1in; margin-right: 0.1in; margin-bottom: 0.08in; background: transparent; color: #b8860b; background: transparent; page-break-after: avoid }
+		h1.western { font-family: "Liberation Serif", serif; font-size: 28pt; font-weight: bold }
+		h1.cjk { font-family: "DejaVu Sans"; font-size: 24pt; font-weight: bold }
+		h1.ctl { font-family: "FreeSans"; font-size: 24pt; font-weight: normal }
+		h2 { margin-left: 0.1in; margin-right: 0.1in; margin-top: 0.3in; margin-bottom: 0.3in; background: transparent; border: none; padding: 0in; color: #000000; letter-spacing: 2.5pt; text-align: left; background: transparent; page-break-before: auto; page-break-after: auto }
+		h2.western { font-family: "Piboto"; font-size: 18pt; font-weight: bold }
+		h2.cjk { font-family: "DejaVu Sans"; font-size: 18pt; font-weight: bold }
+		h2.ctl { font-family: "FreeSans"; font-size: 18pt; font-weight: normal }
+		h3 { margin-left: 0.1in; margin-right: 0.1in; margin-top: 0.1in; margin-bottom: 0.1in; background: transparent; border-top: none; border-bottom: 1.00pt solid #f5deb3; border-left: none; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0in; padding-right: 0in; letter-spacing: 2.5pt; text-align: left; background: transparent; page-break-before: auto; page-break-after: avoid }
+		h3.western { font-family: "Piboto"; font-size: 16pt; font-weight: bold }
+		h3.cjk { font-family: "DejaVu Sans"; font-size: 16pt; font-weight: bold }
+		h3.ctl { font-family: "FreeSans"; font-size: 16pt; font-weight: normal }
+		p.highlite { background: #f5deb3 }
+		a:link { color: #000080; so-language: zxx; text-decoration: underline }
+		a:visited { color: #800000; so-language: zxx; text-decoration: underline }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" bgcolor="#fff8dc" dir="ltr">
+<img src="../Assets/micro%20symbol.png" name="Image1" align="left" width="64" height="76" border="0"/>
+<h1 class="western">
+microLogger</h1>
+<p class="western" style="margin-left: 0in; margin-right: 0in"><br/>
+<br/>
+
+</p>
+<h2 class="western" style="background: #f5deb3">Overview - In Work</h2>
+<p class="western"><font color="#b8860b"><b>microLogger</b></font> is
+a Python3 <a href="https://wiki.python.org/moin/PyQt">PyQt</a>
+application for data and video collection. <font color="#b8860b"><b>microLogger</b></font>
+provides the following capabilities / outputs:</p>
+<ul>
+	<li><p class="western">Data collection rates of up to 500 samples
+	per second (sps) are supported. Note, the actual data collection
+	rate will depend on the number of data channels being sampled during
+	each collection cycle. <font color="#b8860b"><b>microLogger</b></font>
+	includes a timestamp for each data collection .</p>
+	<li><p class="western">Data from up to eight (8) input channels.
+	Sampling eight channels results in an effective data collection rate
+	of 400 sps at a 50 hz sample rate or 800 sps at a 100 hz sample
+	rate.</p>
+	<li><p class="western">Data may be saved to external files in a
+	comma separated value (csv) format. Additional data may be output to
+	the first line.</p>
+	<li><p class="western">Concurrent video collection. Video may be
+	saved in h264 or mjpeg formats. Note, <font color="#b8860b"><b>microLogger
+	</b></font>currently only supports the Raspberry Pi PiCamera module.
+	Video frame rates up to 60 fps. Camera exposure control.</p>
+	<li><p class="western">Graphical display of the data collection
+	process in real-time. Many options available to control display
+	format.</p>
+	<li><p class="western">Automatic organization of Experiments. Lab
+	Notebook created for each new Experiment.</p>
+</ul>
+<h3 class="western">Index</h3>
+<ol>
+	<li><p class="western" style="margin-bottom: 0.02in; font-weight: normal">
+	<font color="#000000">Theory of Operation</font></p>
+	<li><p class="western" style="margin-bottom: 0.02in"><font color="#b8860b"><b>microLogger</b></font>
+	User Interface</p>
+	<li><p class="western" style="margin-bottom: 0.02in"><a href="#Experiments|outline">Experiments</a></p>
+	<li><p class="western" style="margin-bottom: 0.02in"><a href="#Data acquisition and data logging|outline">Data
+	acquisition and data logging</a></p>
+	<ol>
+		<li><p class="western" style="margin-bottom: 0.02in">Description</p>
+		<li><p class="western" style="margin-bottom: 0.02in">Log file
+		format</p>
+		<li><p class="western" style="margin-bottom: 0.02in">Logging
+		preferences</p>
+	</ol>
+	<li><p class="western" style="margin-bottom: 0.02in"><a href="#Video acquisition|outline">Video
+	Acquisition</a></p>
+	<ol>
+		<li><p class="western" style="margin-bottom: 0.02in">Description</p>
+		<li><p class="western" style="margin-bottom: 0.02in">Using the
+		PiCamera</p>
+		<li><p class="western" style="margin-bottom: 0.02in">Using the
+		Webcam</p>
+	</ol>
+	<li><p class="western" style="margin-bottom: 0.02in"><a href="#Lab Notebook|outline">Lab
+	Notebook</a></p>
+	<li><p class="western" style="margin-bottom: 0.02in"><a href="Menu.html#Menu_View">Menus</a></p>
+	<li><p class="western" style="margin-bottom: 0.02in"><a href="gpl-3.0.html">GPL
+	License</a></p>
+	<li><p class="western" style="margin-bottom: 0.02in"><a href="Installation.html">Installation
+	requirements</a></p>
+</ol>
+<h3 class="western">Theory of Operation</h3>
+<p class="western"><font color="#b8860b"><b>microLogger</b></font> is
+a general purpose, low frequency (1Hz to 500Hz), data and video
+acqusition system 
+</p>
+<h3 class="western"><font color="#b8860b">microLogger</font> user
+interface</h3>
+<img src="microLogger%20Help%20new_html_3ecef32806f92216.png" name="Image2" align="left" width="661" height="463">
+  <br clear="left"/>
+</img>
+
+<p class="western"><br/>
+<br/>
+
+</p>
+<p class="western">The <a href="Menu.html#Main%20menu%7Coutline">Main
+Menu </a><span style="font-weight: normal">contains the options
+affecting the operation and display of </span><font color="#b8860b"><b>microLogger</b></font><span style="font-weight: normal">.</span></p>
+<p class="western">The <b>Control pane </b>displays the ADC channels
+allowing the user to specify what Channels are active, and what
+inputs are used for From and To. 
+</p>
+<p class="western">The <b>Plot</b> <b>pane </b>
+</p>
+<p class="western"><span style="font-weight: normal">The </span><b>Plot
+toolbar</b> <span style="font-weight: normal">pane</span></p>
+<p class="western"><span style="font-weight: normal">The </span><b>Status
+bar</b></p>
+<p class="western"><span style="font-weight: normal">The </span><b>MouseXY
+pane</b> <span style="font-weight: normal">displays the current mouse
+position for the plot. The format </span>
+</p>
+<h3 class="western"><a name="Experiments|outline"></a><a name="Experiments|outline"></a>
+Experiments</h3>
+<p class="western"><font color="#b8860b"><b>microLogger</b></font>
+uses the concept of an Experiment to organize the data collection
+process. All new Experiments are stored under the Experiments
+directory. The default location for the Experiments directory is
+<span style="font-variant: normal"><font face="Piboto Light"><span style="font-style: normal">home</span></font></span><font face="Piboto Light"><i>/</i></font><span style="font-variant: normal"><font face="Piboto Light"><span style="font-style: normal">pi/Documents.</span></font></span></p>
+<p class="highlite"><span style="font-variant: normal"><font face="Piboto Light"><span style="font-style: normal">I</span></font></span><span style="font-variant: normal"><span style="font-style: normal">t
+is </span></span><i><b>strongly recommended</b></i><span style="font-variant: normal">
+</span><span style="font-variant: normal"><span style="font-style: normal">that
+the</span></span><span style="font-variant: normal"> </span><span style="font-variant: normal"><span style="font-style: normal">default
+Experiments directory path be changed – preferably to an external
+USB drive. Data and video collections can quickly eat into storage
+space.</span></span></p>
+<p class="western"><span style="font-variant: normal"><span style="font-style: normal">To
+change the </span></span><span style="font-variant: normal"><font face="Piboto Light"><span style="font-style: normal">directory</span></font></span><span style="font-variant: normal"><span style="font-style: normal">,
+navigate to </span></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">File
+→</span></span></span><span style="font-variant: normal"> </span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">System
+preferences </span></span></span><span style="font-variant: normal"><span style="font-style: normal">to
+display the </span></span><span style="font-variant: normal"><font color="#b8860b"><span style="font-style: normal"><b>microLogger</b></span></font></span><span style="font-variant: normal">
+</span><span style="font-variant: normal"><span style="font-style: normal"><a href="System%20Prefs.html">System
+preferences dialog</a>. On the first tab (Experiment) is where you
+can set the default path for all new Experiments. For example, if you
+navigate to the path </span></span><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal"><span style="font-weight: normal">/media/pi/MyUSB</span></span></font></span><span style="font-variant: normal">
+</span><span style="font-variant: normal"><span style="font-style: normal">and
+select it, then the following directory path is created if it doesn’t
+already exist:</span></span></p>
+<p class="western" style="margin-left: 1.68in"><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal"><span style="font-weight: normal">/media/pi/MyUSB</span></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">/</span></span></span><span style="font-variant: normal"><font color="#780373"><span style="font-style: normal"><span style="font-weight: normal">Experiments</span></span></font></span></p>
+<p class="western"><span style="font-variant: normal"><span style="font-style: normal">Now,
+every time you create a new Experiment (using </span></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">File
+→</span></span></span><span style="font-variant: normal"> </span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">New
+experiment</span></span></span><span style="font-variant: normal"><span style="font-style: normal">),
+for example </span></span><span style="font-variant: normal"><font color="#f10d0c"><span style="font-style: normal"><b>New_1</b></span></font></span><span style="font-variant: normal"><span style="font-style: normal">,
+then the following folders are created:</span></span></p>
+<p class="western" style="margin-left: 1.68in"><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal"><span style="font-weight: normal">/media/pi/MyUSB</span></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">/</span></span></span><span style="font-variant: normal"><font color="#780373"><span style="font-style: normal"><span style="font-weight: normal">Experiments</span></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">/</span></span></span><span style="font-variant: normal"><font color="#f10d0c"><span style="font-style: normal"><span style="font-weight: normal">New_1</span></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">/LabNotebook</span></span></span></p>
+<p class="western" style="margin-left: 1.68in"><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal"><span style="font-weight: normal">/media/pi/MyUSB</span></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">/</span></span></span><span style="font-variant: normal"><font color="#780373"><span style="font-style: normal"><span style="font-weight: normal">Experiments</span></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">/</span></span></span><span style="font-variant: normal"><font color="#f10d0c"><span style="font-style: normal"><span style="font-weight: normal">New_1</span></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">/ConfigurationFiles</span></span></span></p>
+<p class="western" style="margin-left: 1.68in; font-weight: normal"><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal">/media/pi/MyUSB</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#780373"><span style="font-style: normal">Experiments</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#f10d0c"><span style="font-style: normal">New_1</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/DataLogs</span></span></p>
+<p class="western" style="margin-left: 1.68in; font-weight: normal"><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal">/media/pi/MyUSB</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#780373"><span style="font-style: normal">Experiments</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#f10d0c"><span style="font-style: normal">New_1</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/DataLogs/VideoFiles</span></span></p>
+<p class="western" style="margin-left: 1.68in; font-weight: normal"><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal">/media/pi/MyUSB</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#780373"><span style="font-style: normal">Experiments</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#f10d0c"><span style="font-style: normal">New_1</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/Screenshots</span></span></p>
+<p class="western" style="margin-left: 1.68in; font-weight: normal"><span style="font-variant: normal"><font color="#468a1a"><span style="font-style: normal">/media/pi/MyUSB</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#780373"><span style="font-style: normal">Experiments</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/</span></span><span style="font-variant: normal"><font color="#f10d0c"><span style="font-style: normal">New_1</span></font></span><span style="font-variant: normal"><span style="font-style: normal">/Pictures</span></span></p>
+<p class="western" style="margin-top: 0.17in; margin-bottom: 0.08in; font-weight: normal; line-height: 100%; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt">What is
+stored in each experiment folder:</font></font></p>
+<ol>
+	<li><p class="western" style="font-weight: normal"><span style="font-variant: normal"><span style="font-style: normal">The
+	</span></span><span style="font-variant: normal"><span style="font-style: normal"><b>LabNotebook</b></span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal">folder
+	contains the LabNotebook file and all associated data (such as
+	inserted images). </span></span><span style="font-variant: normal"><span style="font-style: normal"><u>If
+	no experiment is active, there is no Lab Notebook active.</u></span></span></p>
+	<li><p class="western" style="font-weight: normal"><span style="font-variant: normal"><span style="font-style: normal">The
+	</span></span><span style="font-variant: normal"><span style="font-style: normal"><b>ConfigurationFiles</b></span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal">folder
+	contains all of the configuration</span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal">files
+	(*.msf</span></span><span style="font-variant: normal"> </span><span style="font-variant: normal"><span style="font-style: normal">files)
+	created by the user for this experiment. Each configuration</span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal">file
+	contains a snapshot of the current state of </span></span><span style="font-variant: normal"><font color="#b8860b"><span style="font-style: normal"><b>microLogger</b></span></font></span><span style="font-variant: normal"><font color="#000000">
+	</font></span><span style="font-variant: normal"><font color="#000000"><span style="font-style: normal">including
+	preferences, data acquisition, camera, video, and plot settings</span></font></span><span style="font-variant: normal"><span style="font-style: normal">.
+	This feature is useful</span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal">if
+	the user requires multiple </span></span><span style="font-variant: normal"><font color="#b8860b"><span style="font-style: normal"><b>microLogger</b></span></font></span><span style="font-variant: normal">
+	configurations </span><span style="font-variant: normal"><span style="font-style: normal">for
+	a particular experiment.</span></span></p>
+	<li><p class="western"><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">The
+	</span></span></span><span style="font-variant: normal"><span style="font-style: normal"><b>DataLogs</b></span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">folder
+	contain all of the data logs and video files for this experiment.
+	Data logs are stored as a text file in comma separated values (csv)
+	format. Video files may be stored in <a href="#H264">h264 or mjpeg</a>
+	format.</span></span></span></p>
+	<li><p class="western"><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">The
+	</span></span></span><span style="font-variant: normal"><span style="font-style: normal"><b>VideoFiles</b></span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">folder
+	contain all video captured for this experiment.</span></span></span></p>
+	<li><p class="western"><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">The
+	</span></span></span><span style="font-variant: normal"><span style="font-style: normal"><b>Screenshots</b></span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">folder
+	contain all of the screen shots captured by the user for this
+	experiment. Screen shot formats include PNG, JPEG, and BMP. The
+	default image save format is set in <a href="System%20Prefs.html">System
+	Preferences</a>.</span></span></span></p>
+	<li><p class="western"><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">The
+	</span></span></span><span style="font-variant: normal"><span style="font-style: normal"><b>Pictures</b></span></span><span style="font-variant: normal">
+	</span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">folder
+	contains all of the pictures taken for this experiment.</span></span></span></p>
+</ol>
+<p class="western" style="font-variant: normal; font-style: normal; font-weight: normal">
+<font face="Piboto"><font size="4" style="font-size: 14pt">No
+experiment selected</font></font></p>
+<p class="western"><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">You
+do not</span></span></span><span style="font-variant: normal"> </span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">have
+to create or open an Experiment in order to use </span></span></span><span style="font-variant: normal"><font color="#b8860b"><span style="font-style: normal"><b>microLogger</b></span></font></span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">.
+If you don’t open or create an Experiment, then the datalogs, video
+files, screenshots, pictures, and configuration</span></span></span><span style="font-variant: normal">
+</span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">files
+are saved under the default directories using the default filenames
+found in the System preferences dialog under the</span></span></span><span style="font-variant: normal">
+</span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal"><a href="System%20Prefs.html#No%20Experiment%20selected%20tab%7Coutline">No
+experiment s</a><a href="System%20Prefs.html#No%20Experiment%20selected%20tab%7Coutline">elected</a></span></span></span><span style="font-variant: normal">
+</span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">tab</span></span></span><span style="font-variant: normal">
+</span>
+</p>
+<p class="western"><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">Note
+that no</span></span></span><span style="font-variant: normal"> </span><span style="font-variant: normal"><span style="font-style: normal"><span style="font-weight: normal">Lab
+Notebook is created or saved when no experiment is selected.</span></span></span></p>
+<h3 class="western"><a name="Data acquisition and data logging|outline"></a><a name="Data acquisition and data logging|outline"></a>
+Data acquisition and data logging</h3>
+<p class="western" style="margin-top: 0.1in; line-height: 100%; background: transparent; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt"><b>Description</b></font></font></p>
+<p class="western">Prior to the start of data logging, logging
+parameters may be modified by navigating to <a href="Menu.html">Capture
+→ Logging options</a> to display the <a href="Logging%20Options.html">Logging
+options dialog</a>. 
+</p>
+<p class="western">When Start logging is toggled On (via the main
+menu <a href="Menu.html"><span style="font-weight: normal">Capture →
+Start logging</span></a><b>,</b> <span style="font-weight: normal">or
+by</span> <span style="font-weight: normal">using the shortcut Ctrl+L</span>
+<span style="font-weight: normal">or pressing the Plot toolbar button
+Start logging:</span></p>
+<ul>
+	<li><p class="western">A new data log-file is created using the
+	filename format specified under <a href="System%20Prefs.html">System
+	preferences</a>.</p>
+	<li><p class="western">The data acquisition process is notified to
+	start writing data to the log-file. At this point the time-stamp is
+	reset to 0.</p>
+</ul>
+<p class="western">Logging may be paused by navigating to Capture →
+Pause logging or pressing the plot toolbar button Pause logging.</p>
+<p class="western">Logging continues until logging is toggled off.
+When toggled Off:</p>
+<ul>
+	<li><p class="western">The data acquisition process is notified to
+	stop writing data to the log-file</p>
+	<li><p class="western">The data acquisition process closes the
+	log-file</p>
+</ul>
+<p class="western" style="margin-top: 0.1in; line-height: 100%; background: transparent; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt"><b>Logging
+preferences</b></font></font></p>
+<h3 class="western"><a name="Video acquisition|outline"></a>Video
+acquisition</h3>
+<p class="western" style="margin-top: 0.1in; line-height: 100%; background: transparent; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt"><b>Description</b></font></font></p>
+<p class="western"><b>Startup and camera detection</b></p>
+<p class="western">At startup, <font color="#b8860b"><b>microLogger</b></font>
+checks if the libraries <a href="https://picamera.readthedocs.io/en/release-1.10/api.html">picamera</a>
+and <a href="https://opencv.org/">OpenCV</a> have been installed. If
+neither are present, then all menu functions associated with video
+preview, capture and display are disabled. 
+</p>
+<p class="western">If the picamera library is installed, then the
+software attempts to communicate with the PiCamera module. A failure
+here indicates either (1) the PiCamera is not connected to the RPi,
+or (2) there is a PiCamera malfunction. In either case, video
+functionality for the PiCamera is disabled. 
+</p>
+<p class="western">If the OpenCV library is installed, the software
+attempts to communicate with any webcam connected to the RPi via the
+USB ports. A failure here indicates either (1) no webcam is connected
+to the RPi, or (2) there is a webcam malfunction. In either case,
+video functionality for the webcam is disabled. 
+</p>
+<p class="western">If any camera is detected, <font color="#b8860b"><b>microLogger</b></font>
+provides an interface to record and save video files. Currently, only
+the Raspberry Pi PiCamera is supported.</p>
+<p class="western"><b>Video capture</b></p>
+<p class="western"><span style="font-weight: normal">Prior to the
+start of Video capture, camera and annotation parameters may be
+modifed by navigating to <a href="Menu.html">Capture → Video
+options</a> to display the <a href="Camera%20Options.html">Video
+options dialog</a>. </span>
+</p>
+<p class="western">Video capture is toggled On/Off by navigating to
+<a href="Menu.html">Capture → Create video when capturing data</a>.</p>
+<p class="western">When Start logging is toggled On (by navigating to
+<a href="Menu.html"><span style="font-weight: normal">Capture →
+Start logging</span></a><b>,</b> <span style="font-weight: normal">or
+by</span> <span style="font-weight: normal">using the shortcut
+</span><b>Ctrl+G</b><span style="font-weight: normal">, or pressing
+the Plot toolbar button Start logging:</span></p>
+<ul>
+	<li><p class="western">The relative time-stamp is reset to 0.</p>
+	<li><p class="western">If there is a video camera selected, a new
+	video log-file is created using the filename format specified under
+	<a href="System%20Prefs.html">System preferences</a>.</p>
+	<li><p class="western">The camera process is notified to start
+	recording data. A relative time-stamp and any text annotations are
+	added to the video during recording. While recording video, the
+	ability to change Video options are disabled. 
+	</p>
+</ul>
+<p class="western">Video acqusition continues until logging is
+toggled off. When toggled Off:</p>
+<ul>
+	<li><p class="western">If there is a video camera selected, the
+	camera process is notified to stop recording and close the video
+	file.</p>
+</ul>
+<p class="western" style="margin-top: 0.1in; line-height: 100%; background: transparent; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt"><b>Using
+the PiCamera</b></font></font></p>
+<p class="western"><font size="2" style="font-size: 10pt">Thanks to
+<a href="https://www.raspberrypi.org/documentation/hardware/camera/">https://www.raspberrypi.org/documentation/hardware/camera/</a>
+for this introductory paragraph.</font></p>
+<p class="western">The Raspberry Pi Camera Modules are official
+products from the Raspberry Pi Foundation. The original 5-megapixel
+model was released in 2013, and an 8-megapixel Camera Module v2 was
+released in 2016. For both iterations, there are visible light and
+infrared versions. A 12-megapixel High Quality Camera was released in
+2020. There is no infrared version of the HQ Camera, however the IR
+Filter can be removed if required. 
+</p>
+<p class="western"><font size="4" style="font-size: 14pt"><b>Camera
+parameters:</b></font></p>
+<p class="western">General camera parameters that may be set for the
+camera include ….. All <font face="Piboto Light"><span style="font-weight: normal">camera
+parameters may be adjusted in the <a href="Camera%20Options.html">Video
+options</a> dialog.</span></font></p>
+<p class="western">Captured video is captured and saved in one of two
+formats: <span style="font-weight: normal">h264</span> and <span style="font-weight: normal">mjpeg</span>.</p>
+<p class="western"><b>h264: </b><span style="font-weight: normal">The
+h264</span> codec (the default codec for <font color="#b8860b"><b>microLogger</b></font>)
+incorporates compression and can store partial frames that only
+contain differences from the last stored complete frame. 
+</p>
+<p class="western">The general h264 parameters include Profile,
+Level, Quality, and Bitrate. The user should generally leave these
+options in their default state; however, lowering the Level to e.g.,
+3 and the bitrate to 8000000 may lower the CPU/GPU load encoding the
+video. It’s recommended the user leave the more complex h264
+encoder parameters Intra-Period, Intra-Refresh, SPS/PPS headers,
+Supplemental Enhancement Information, and SPS Time information, in
+their default state. 
+</p>
+<p class="western">All of the options discussed above may be edited
+in the <a href="H264.html">Video codec options</a> dialog.</p>
+<p class="western"><b>mjpeg: </b><span style="font-weight: normal">The
+mjpeg</span> codec incorporates compression but always output
+complete images in each frame. Mjpeg options include bitrate and
+quality. These options may be editied in the <a href="H264.html">Video
+codec options</a> dialog.</p>
+<p class="western"><b>Converting video files to mp4 format: </b>
+</p>
+<p class="western"><b>mp4</b><b>:  </b><span style="font-weight: normal">The
+mp4 format is a good codec to use when viewing video files in
+</span><font color="#b8860b"><font face="Piboto Light"><b>microLogger</b></font></font><span style="font-weight: normal">
+(using the </span><u><b>F</b></u><b>ile | Open mp4 video file…</b><span style="font-weight: normal">
+command) or in external programs such as VLC.  </span><font color="#b8860b"><font face="Piboto Light"><b>microLogger</b></font></font><span style="font-weight: normal">
+provides the option to convert h264 files to mp4 files as they are
+created. Optionally, the user may change all h264 files in a
+directory to mp4 files using the <a href="Open%20mp4%20video.html">File
+| Batch convert h264 files… </a>command.</span></p>
+<p class="western"><b>Annotations: </b>
+</p>
+<p class="western">Annotations may be added to the video output.
+Annotations are text overlays on the video output. At a minimum
+<font color="#b8860b"><b>microLogger</b></font><font color="#000000">
+</font><font color="#000000"><span style="font-weight: normal">adds a
+delta time (e.g. 12.12sec) to the video. This delta time reflects the
+time from when an experiment was started to the current time. Since
+the <a href="#Data acquisition and data logging|outline">data logs</a>
+have a similar delta time, comparisons between the log file and the
+video file can easily be made.</span></font></p>
+<p class="western"><font color="#000000"><span style="font-weight: normal">Other
+options include the frame number (located on its own line), user
+defined text, </span></font><font color="#ff0000"><u><b>and maybe
+some other stuff!</b></u></font><font color="#000000"><span style="font-weight: normal">!!
+</span></font><font color="#000000"><font face="Piboto Light"><span style="font-weight: normal">The
+annotation options</span></font></font><font color="#000000"> </font><font color="#000000"><font face="Piboto Light"><span style="font-weight: normal">may
+be adjusted in the <a href="Camera%20Options.html">Video options</a>
+dialog.</span></font></font></p>
+<p class="western" style="margin-top: 0.17in; margin-bottom: 0.08in; line-height: 100%; page-break-after: avoid">
+<font face="Piboto"><font size="3" style="font-size: 12pt"><b>Video
+preview</b></font></font></p>
+<p class="western">The location, size, and visibility of the preview
+window is set in the <a href="Video%20Preview.html">Video Preview
+dialog</a>.</p>
+<p class="western"><font face="Piboto"><font size="4" style="font-size: 14pt"><b>Using
+a Webcam</b></font></font></p>
+<p class="western">Nothing to see here</p>
+<h3 class="western"><a name="Lab Notebook"></a><a name="Lab Notebook|outline"></a>
+Lab Notebook</h3>
+<p class="western">The l<a href="Lab%20Notebook.html">ab notebook</a>
+is an HTML editor that may be used to keep notes on the experiment.
+There is a unique Lab Notebook for every experiment under the
+currently active Experiments directory (see <a href="#Experiments|outline">Experiments</a>
+above). No Lab Notebook is created nor available for editing when no
+experiment is selected.</p>
+<p class="western">Lab Notebook options may be set in the <a href="Lab%20Notebook%20Options.html">Lab
+notebook options</a> dialog.</p>
+<h3 class="western">Anything else here?</h3>
+<p class="western"><br/>
+<br/>
+
+</p>
+</body>
+</html>

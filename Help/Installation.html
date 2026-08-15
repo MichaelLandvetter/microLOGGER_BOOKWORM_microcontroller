@@ -1,0 +1,350 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 6.1.5.2 (Linux)"/>
+	<meta name="created" content="2021-02-20T04:13:05.695668329"/>
+	<meta name="changed" content="2021-02-28T13:11:36.519419581"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin-left: 0.79in; margin-right: 0.39in; margin-top: 0.39in; margin-bottom: 0.39in }
+		p { margin-left: 0.1in; margin-right: 0.1in; margin-bottom: 0.08in; background: transparent; line-height: 115%; background: transparent }
+		p.western { font-family: "Piboto Light"; font-weight: normal }
+		h1 { margin-left: 0.1in; margin-right: 0.1in; margin-top: 0.08in; margin-bottom: 0.08in; background: transparent; color: #b8860b; background: transparent; page-break-after: avoid }
+		h1.western { font-family: "Liberation Serif", serif; font-size: 28pt; font-weight: bold }
+		h1.cjk { font-family: "DejaVu Sans"; font-size: 24pt; font-weight: bold }
+		h1.ctl { font-family: "FreeSans"; font-size: 24pt; font-weight: normal }
+		h2 { margin-left: 0.1in; margin-right: 0.1in; margin-top: 0.14in; margin-bottom: 0.08in; background: transparent; letter-spacing: 2.5pt; text-align: left; background: transparent; page-break-after: avoid }
+		h2.western { font-family: "Piboto"; font-size: 18pt; font-weight: bold }
+		h2.cjk { font-family: "DejaVu Sans"; font-size: 18pt; font-weight: bold }
+		h2.ctl { font-family: "FreeSans"; font-size: 18pt; font-weight: normal }
+		h3 { margin-left: 0.1in; margin-right: 0.1in; margin-top: 0.1in; margin-bottom: 0.08in; background: transparent; border-top: none; border-bottom: 1px solid #f5deb3; border-left: none; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0in; padding-right: 0in; letter-spacing: 2.5pt; background: transparent; page-break-after: avoid }
+		h3.western { font-family: "Piboto"; font-size: 16pt; font-weight: bold }
+		h3.cjk { font-family: "DejaVu Sans"; font-size: 14pt; font-weight: bold }
+		h3.ctl { font-family: "FreeSans"; font-size: 14pt; font-weight: normal }
+		td p { margin-left: 0.2in; margin-right: 0.2in; margin-bottom: 0.1in; background: transparent; text-align: left; background: transparent }
+		td p.western { font-family: "Piboto Light"; font-size: 11pt; font-weight: normal }
+		th p { margin-left: 0.2in; margin-right: 0.2in; margin-bottom: 0.1in; background: transparent; text-align: center; background: transparent }
+		th p.western { font-family: "Piboto Light"; font-size: 11pt; font-weight: bold }
+		th p.cjk { font-weight: bold }
+		th p.ctl { font-weight: normal }
+		a:link { color: #000080; so-language: zxx; text-decoration: underline }
+		a:visited { color: #800000; so-language: zxx; text-decoration: underline }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" bgcolor="#fff8dc" dir="ltr"><h1 class="western">
+<img src="../Assets/micro%20symbol.png" name="Image1" align="left" width="64" height="76" border="0"/>
+MicroLogger</h1>
+<p class="western"><br/>
+<br/>
+
+</p>
+<h2 class="western" style="background: #f5deb3">Installation
+requirements</h2>
+<h3 class="western">Hardware</h3>
+<p class="western" style="margin-left: 0in; margin-right: 0in; margin-top: 0.17in; line-height: 100%; background: transparent; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt"><b>Raspberry
+Pi</b></font></font></p>
+<p class="western"><font color="#b8860b"><b>microLogger</b></font> ws
+developed on a <b>Raspberry Pi (RPi) 4 Model B Rev 1.2</b>, board
+code c03112, with 4GBytes of RAM. Because multiple processes
+(requiring multiple cores) are used when running <font color="#b8860b"><b>microLogger</b></font>,
+the latest models of the RPi are recommended (such as Models 3B and
+above). The more processing cores and RAM, the faster the clock
+speeds, the better.</p>
+<p class="western" style="margin-left: 0in; margin-right: 0in; margin-top: 0.17in; line-height: 100%; background: transparent; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt"><b>Analog
+to Digital converter</b></font></font></p>
+<p class="western"><font color="#b8860b"><b>microLogger</b></font>
+was developed and tested using the <a href="High-Precision-AD-DA-User-Manual.pdf"><font color="#000000"><span style="text-decoration: none">High
+Precision AD/DA Board model</span></font></a>:</p>
+<ul>
+	<li><p class="western">High-Precision AD/DA Expansion Board for
+	Raspberry Pi 4B/3B+/3B/2B/Zero/W/Zero WH and Jetson Nano, Add
+	High-Precision AD/DA Functions to Pi. Onboard ADS1256 8-CH 24bit ADC
+	and DAC8532 2-CH 16bit DAC. 
+	</p>
+	<ul>
+		<li><p class="western">Onboard ADS1256, 8ch 24bit high-precision
+		ADC (4ch differential input), 30ksps sampling rate</p>
+		<li><p class="western">Onboard DAC8532, 2ch 16bit high-precision
+		DAC</p>
+		<li><p class="western">Read full specs <a href="High-Precision-AD-DA-User-Manual.pdf">here</a></p>
+	</ul>
+	<li><p class="western">Note, this is the<span style="text-decoration: none">
+	</span><u><b>only board currently supported by </b></u><font color="#b8860b"><u><b>microLogger</b></u></font>.</p>
+	<li><p class="western">The Serial Peripheral Interface (SPI) must be
+	enabled on the RPi to enable communication with this model ADC
+	board. Access this option via the RPi menu <b>Preferences |
+	Raspberry Pi Configuration</b> under the Interfaces tab.</p>
+	<li><p class="western"><font size="3" style="font-size: 12pt"><span style="font-weight: normal">Setting
+	Jumpers: </span></font>The AD/DA board requires changes to the
+	default jumpers as follows:</p>
+	<ul>
+		<li><p class="western"><span style="text-decoration: none">Remove</span>
+		the two yellow jumpers that are connecting AD1 to ADR and AD0 to
+		ADJ. 
+		</p>
+		<li><p class="western">Ensure the jumper identified by JMP_AGND is
+		inserted to connect AINCOM to AGND. 
+		</p>
+		<li><p class="western">The remaining jumpers may stay in their
+		default configuration.</p>
+	</ul>
+</ul>
+<center>
+	<table width="576" cellpadding="4" cellspacing="0">
+		<col width="225"/>
+
+		<col width="333"/>
+
+		<tr valign="top">
+			<td width="225" style="background: transparent" style="border: none; padding: 0in">
+				<img src="Installation_html_72e9eb2b521d87cc.jpg" name="Image2" align="left" width="180" height="155" border="0"/>
+<p class="western" align="left">
+				<br/>
+
+				</p>
+			</td>
+			<td width="333" style="background: transparent" style="border: none; padding: 0in"><p class="western">
+				<font face="Piboto Light">View <a href="Big%20ADC%20Board.html">larger
+				image</a></font></p>
+				<p class="western" align="left"><span style="font-variant: normal"><font color="#000000"><span style="text-decoration: none"><font face="Piboto Light"><font size="3" style="font-size: 12pt"><span style="font-style: normal"><span style="font-weight: normal">View
+				board ordering information on <a href="https://www.amazon.com/High-Precision-AD-Expansion-Board-Raspberry/dp/B083WN119J/ref=sr_1_1?dchild=1&amp;keywords=ADS1256+8-CH+24bit&amp;qid=1613851484&amp;sr=8-1">Amazon</a>.</span></span></font></font></span></font></span></p>
+			</td>
+		</tr>
+	</table>
+</center>
+<p class="western" style="margin-left: 0in; margin-right: 0in"><br/>
+<br/>
+
+</p>
+<p class="western" style="margin-left: 0in; margin-right: 0in; margin-top: 0.17in; line-height: 100%; background: transparent; page-break-after: avoid">
+<font face="Piboto"><font size="4" style="font-size: 14pt"><b>Camera</b></font></font></p>
+<p class="western">Currently, <font color="#b8860b"><b>microLogger</b></font>
+only supports the RPi PiCamera. Any model (V1 thru HQ) should work.
+The camera interface must be enabled on the RPi to enable
+communication. Access this option via the RPi menu <b>Preferences |
+Raspberry Pi Configuration</b> under the Interfaces tab.</p>
+<p class="western">A future update will add support for webcams
+connected to the RPi USB port.</p>
+<p class="western"><br/>
+<br/>
+
+</p>
+<center>
+	<table width="66%" cellpadding="0" cellspacing="0">
+		<col width="135*"/>
+
+		<col width="121*"/>
+
+		<tr valign="top">
+			<td width="53%" height="10" style="border: none; padding: 0in"><p class="western" style="margin-left: 0in; margin-right: 0in">
+				<img src="Installation_html_f93f1538e1a8e5ec.jpg" name="Image3" align="left" width="120" height="80">
+  <br clear="left"/>
+</img>
+<br/>
+
+				</p>
+			</td>
+			<td width="47%" style="border: none; padding: 0in"><p class="western" style="margin-left: 0in; margin-right: 0in">
+				<img src="Installation_html_9c00beb6abd986cd.jpg" name="Image4" align="left" width="99" height="99">
+  <br clear="left"/>
+</img>
+<br/>
+
+				</p>
+			</td>
+		</tr>
+		<tr valign="top">
+			<td width="53%" style="border: none; padding: 0in"><p class="western" align="center">
+				HQ model</p>
+			</td>
+			<td width="47%" style="border: none; padding: 0in"><p class="western" align="center">
+				V1 and V2 models</p>
+			</td>
+		</tr>
+	</table>
+</center>
+<h3 class="western">Operating system</h3>
+<p class="western">All software development and test was done under
+<b>Raspbian GNU/Linux (buster) version 10.</b></p>
+<h3 class="western">Standard libraries</h3>
+<p class="western">The following libraries are already installed with
+the latest version of Raspbian.</p>
+<table width="100%" cellpadding="2" cellspacing="0">
+	<col width="63*"/>
+
+	<col width="193*"/>
+
+	<tbody>
+		<tr valign="top">
+			<th width="25%" bgcolor="#f5deb3" style="background: #f5deb3" style="border: none; padding: 0in"><p class="western">
+				Library</p>
+			</th>
+			<th width="75%" bgcolor="#f5deb3" style="background: #f5deb3" style="border: none; padding: 0in"><p class="western">
+				Notes</p>
+			</th>
+		</tr>
+		<tr valign="top">
+			<td width="25%" height="3" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+				Python3</p>
+			</td>
+			<td width="75%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+				Operating environment. 
+				</p>
+				<p class="western">Version 3.7.3 is the <u><b>minimum version
+				required</b></u><u>.</u></p>
+			</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr valign="top">
+			<td width="25%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+				numpy</p>
+			</td>
+			<td width="75%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+				Fast data array manipulations. Tested against version 1.16.2</p>
+			</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr valign="top">
+			<td width="25%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+				picamera</p>
+			</td>
+			<td width="75%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+				Controlling the RPi PiCamera. Tested against version 1.13</p>
+			</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr valign="top">
+			<td width="25%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+				WiringPi</p>
+			</td>
+			<td width="75%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+				Controlling the GPIO pins used to send and receive commands/data
+				from the ADC.</p>
+				<p class="western">Tested against version 2.5.2</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<h3 class="western">Additional Libraries</h3>
+<p class="western">The following libraries are needed in order to run
+<font color="#b8860b"><b>microLogger.</b></font><font color="#000000">
+</font><font color="#000000"><span style="font-weight: normal">To
+ensure the latest, enter the following command in the terminal before
+any of the commands listed in the table: </span></font>
+</p>
+<p class="western" align="center" style="font-weight: normal"><font color="#000000"><font face="Free Mono, monospace">sudo
+apt-get update</font></font></p>
+<table width="100%" cellpadding="2" cellspacing="0">
+	<col width="43*"/>
+
+	<col width="129*"/>
+
+	<col width="84*"/>
+
+	<tr valign="top">
+		<th width="17%" bgcolor="#f5deb3" style="background: #f5deb3" style="border: none; padding: 0in"><p class="western">
+			Library</p>
+		</th>
+		<th width="50%" bgcolor="#f5deb3" style="background: #f5deb3" style="border: none; padding: 0in"><p class="western">
+			Installation command(s)</p>
+		</th>
+		<th width="33%" bgcolor="#f5deb3" style="background: #f5deb3" style="border: none; padding: 0in"><p class="western">
+			Use and version</p>
+		</th>
+	</tr>
+	<tr valign="top">
+		<td width="17%" style="border-top: 1px solid #c0c0c0; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0.02in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			PyQt</p>
+		</td>
+		<td width="50%" style="border-top: 1px solid #c0c0c0; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0.02in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			<font face="FreeMono, monospace">sudo apt-get install
+			python3-pyqt5</font></p>
+		</td>
+		<td width="33%" style="border: 1px solid #c0c0c0; padding: 0.02in"><p class="western">
+			Graphical user interface</p>
+			<p class="western">Tested against version 5.11.3</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="17%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			pyqtgraph</p>
+		</td>
+		<td width="50%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			<font face="FreeMono, monospace">pip3 install pyqtgraph</font></p>
+		</td>
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Display and control of data plots.</p>
+			<p class="western">Tested against version 0.11.0</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="17%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			ImageTK</p>
+		</td>
+		<td width="50%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			<font face="FreeMono, monospace">sudo apt-get install python3-pil
+			python3-pil.imagetk</font></p>
+		</td>
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Image manipulation and saving.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="17%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			Distro</p>
+		</td>
+		<td width="50%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			<font face="FreeMono, monospace">pip3 install distro</font></p>
+		</td>
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Tested against version 1.5.0</p>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="3" width="100%" valign="top" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			The following library OpenCV i<u><b>s not required at this time
+			since no webcam support is provided in this release</b></u>. 
+			</p>
+			<p class="western">Note that <font color="#b8860b"><b>microLogger</b></font>
+			checks for the presence of this library and if it fails, then all
+			webcam support is automatically disabled. In addition, any
+			PiCamera video file playback under <font color="#b8860b"><b>microLogger</b></font>
+			is also disabled.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="17%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			OpenCV</p>
+		</td>
+		<td width="50%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western">
+			<font face="FreeMono, monospace">python3 -m pip install
+			opencv-python</font></p>
+			<p class="western"><font face="FreeMono, monospace">sudo apt-get
+			install libatlas-base-dev</font></p>
+			<p class="western"><font face="FreeMono, monospace">pip3 install
+			imutils</font></p>
+			<p class="western"><font face="FreeMono, monospace">sudo apt-get
+			install libx264-dev</font></p>
+		</td>
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; border-right: 1px solid #c0c0c0; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			OpenCV used to read, store, and view external webcam videos and to
+			allow playback of saved picamera videos within <font color="#b8860b"><b>microLogger</b></font>.</p>
+			<p class="western">Note: these libraries are<span style="text-decoration: none">
+			</span><u><b>not required</b></u> if no external webcam will be
+			used.</p>
+			<p class="western">Tested against version 4.5.1</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-left: 0in; margin-right: 0in"><br/>
+<br/>
+
+</p>
+</body>
+</html>

@@ -1,0 +1,431 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 6.1.5.2 (Linux)"/>
+	<meta name="created" content="2021-02-19T20:06:38.097845347"/>
+	<meta name="changed" content="2021-02-28T17:10:34.258477456"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin-left: 0.79in; margin-right: 0.39in; margin-top: 0.39in; margin-bottom: 0.39in }
+		p { margin-left: 0.1in; margin-right: 0.1in; margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		p.western { font-family: "Piboto Light"; font-weight: normal }
+		h1 { margin-bottom: 0.08in; color: #b8860b; background: transparent; page-break-after: avoid }
+		h1.western { font-family: "Liberation Serif", serif; font-size: 28pt; font-weight: bold }
+		h1.cjk { font-family: "DejaVu Sans"; font-size: 24pt; font-weight: bold }
+		h1.ctl { font-family: "FreeSans"; font-size: 24pt; font-weight: normal }
+		h2 { margin-left: 0.1in; margin-top: 0.3in; margin-bottom: 0.3in; background: #f5deb3; border: none; padding: 0in; color: #000000; letter-spacing: 2.5pt; text-align: left; background: transparent; page-break-before: auto; page-break-after: auto }
+		h2.western { font-family: "Piboto"; font-size: 18pt; font-weight: bold }
+		h2.cjk { font-family: "DejaVu Sans"; font-size: 18pt; font-weight: bold }
+		h2.ctl { font-family: "FreeSans"; font-size: 18pt; font-weight: normal }
+		h3 { margin-left: 0.1in; margin-top: 0.1in; margin-bottom: 0.08in; border-top: none; border-bottom: 1px solid #f5deb3; border-left: none; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0in; padding-right: 0in; letter-spacing: 2.5pt; background: transparent; page-break-after: avoid }
+		h3.western { font-family: "Piboto Light"; font-size: 16pt; font-weight: bold }
+		h3.cjk { font-family: "DejaVu Sans"; font-size: 14pt; font-weight: bold }
+		h3.ctl { font-family: "FreeSans"; font-size: 14pt; font-weight: normal }
+		td p { margin-left: 0.06in; margin-right: 0.06in; background: transparent }
+		td p.western { font-family: "Piboto Light"; font-size: 12pt; font-weight: normal }
+		th p { margin-left: 0.06in; margin-right: 0.06in; background: #f5deb3; font-family: "Piboto Light"; font-size: 12pt; font-weight: bold; text-align: center; background: transparent; page-break-before: auto; page-break-after: auto }
+		a:link { color: #000080; so-language: zxx; text-decoration: underline }
+		a:visited { color: #800000; so-language: zxx; text-decoration: underline }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" bgcolor="#fff8dc" dir="ltr"><h1 class="western">
+<img src="../Assets/micro%20symbol.png" name="Image1" align="left" width="64" height="76" border="0"/>
+MicroLogger</h1>
+<p class="western"><br/>
+<br/>
+
+</p>
+<h2 class="western" style="background: #f5deb3">Video options</h2>
+<p class="western" style="background: #f5deb3"><span style="font-variant: normal"><font color="#000000"><font face="Piboto Light"><font size="3" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">Thanks
+to <a href="https://picamera.readthedocs.io/en/release-1.13/api_camera.html">https://picamera.readthedocs.io/en/release-1.13/api_camera.html</a>
+for the camera option and annotation overlay descriptions provided
+below.</span></span></span></font></font></font></span></p>
+<p class="western">Note that <font color="#b8860b"><b>microLogger</b></font>
+disables access to the camera and annotation while data logging is in
+progress. This ensures that the video stream is neither interrupted
+nor adversely affected while a data log is progressing.</p>
+<h3 class="western">Camera parameters</h3>
+<table width="100%" cellpadding="2" cellspacing="0">
+	<col width="56*"/>
+
+	<col width="200*"/>
+
+	<tr bgcolor="#f5deb3" style="background: #f5deb3" valign="top">
+		<th width="22%" height="1" style="border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0.02in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p>
+			<span style="background: #f5deb3">Camera option</span></p>
+		</th>
+		<th width="78%" style="border: 1px solid #cccccc; padding: 0.02in"><p>
+			<span style="background: #f5deb3">Description</span></p>
+		</th>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Camera VFlip</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			When set, the camera’s output is vertically flipped.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Camera HFlip</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			When set, the camera’s output is horizontally flipped.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" height="109" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Metering mode</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Adjusts the camera’s metering mode. Possible values are:</p>
+			<p class="western" style="margin-bottom: 0.06in">'<b>average</b>'
+			<b>(default)</b>, 'spot', 'backlit', 'matrix'</p>
+			<p class="western">All modes set up two regions: a center region,
+			and an outer region. The major difference between each mode is the
+			size of the center region. The 'backlit' mode has the largest
+			central region (30% of the width), while 'spot' has the smallest
+			(10% of the width). 
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Exposure mode</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Sets the exposure mode of the camera. Possible values are: 
+			</p>
+			<p class="western" style="margin-bottom: 0.06in">‘off', '<b>auto</b><span style="font-weight: normal">'
+			</span><b>(default)</b><span style="font-weight: normal">,</span>
+			'night', 'nightpreview', 'backlight', 'spotlight', 'sports',
+			'snow', 'beach', 'verylong', 'fixedfps', 'antishake', and
+			'fireworks'</p>
+			<p class="western">Exposure mode 'off' is special: this disables
+			the camera’s automatic gain control, fixing the values of
+			digital_gain and analog_gain. 
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Framerate</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Sets the framerate at which video-port based image captures, video
+			recordings, and previews will run. <font color="#b8860b"><b>microLogger</b></font>
+			fixes the framerate values at 10, 15, 20, 25, <b>30 </b><b>(the
+			default)</b>, 40, 50, and 60 frames per second (fps) in order to
+			support the h264 video codec limitations.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" height="202" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Resolution</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Sets the resolution (width x height) at which image captures,
+			video recordings, and previews will be captured. The resolutions
+			shown in the table have been selected based on the PiCamera’s
+			hardware support for <a href="H264.html#h264%20levels%20%7Coutline">h264
+			levels up to 4.2</a>.</p>
+			<table width="100%" cellpadding="2" cellspacing="0">
+				<col width="85*"/>
+
+				<col width="85*"/>
+
+				<col width="85*"/>
+
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: 1px solid #dcdcdc; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0.02in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">L1 - 128 x 96</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: 1px solid #dcdcdc; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0.02in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">L2 - 176 x 144</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border: 1px solid #dcdcdc; padding: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">QVGA - 320 x 240</font></p>
+					</td>
+				</tr>
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">L3 – 352 x 288</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">L4 - 352 x 480</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: 1px solid #dcdcdc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; font-weight: normal; background: transparent">
+						<font size="2" style="font-size: 9pt">L5 - 352 x 576</font></p>
+					</td>
+				</tr>
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt"><b>VGA - 640 x 480</b>
+						<b>(default)</b></font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">PAL - 768 x 576</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: 1px solid #dcdcdc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">480p - 720 x 480</font></p>
+					</td>
+				</tr>
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">576p - 720 x 576</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">WVGA - 800 x 480</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: 1px solid #dcdcdc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">SVGA - 800 x 600</font></p>
+					</td>
+				</tr>
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">FWVGA - 854 x 480</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">WSVGA - 1024 x 600</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: 1px solid #dcdcdc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">XGA - 1024 x 768</font></p>
+					</td>
+				</tr>
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">FHD 720 - 1280 x 720</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">WXGA_1 - 1280 x 768</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: 1px solid #dcdcdc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">WXGA_2 - 1280 x 800</font></p>
+					</td>
+				</tr>
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">SXGA - 1280 x 1024</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">SXGA+ - 1400 x 1050</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: 1px solid #dcdcdc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">UXGA - 1600 x 1200</font></p>
+					</td>
+				</tr>
+				<tr valign="top">
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">WSXGA+ - 1680 x 1050</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<font size="2" style="font-size: 9pt">HD 1080 - 1920 x 1080</font></p>
+					</td>
+					<td width="33%" style="background: transparent" style="border-top: none; border-bottom: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-right: 1px solid #dcdcdc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="center" style="margin-top: 0.06in; background: transparent">
+						<br/>
+
+						</p>
+					</td>
+				</tr>
+			</table>
+			<p class="western" style="margin-bottom: 0.2in"><br/>
+<br/>
+
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-bottom: 0.06in">
+			Format</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Sets the video file format. Two options are available: <b>h264</b>
+			<b>(the default)</b> and mjpeg.</p>
+			<p class="western" style="margin-bottom: 0.06in">Each of the video
+			file formats have <a href="H264.html">options that can be set</a>
+			to control video parameters such as quality and bitrate. 
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-bottom: 0.06in">
+			Params...</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Displays the <a href="H264.html">Video codec options dialog</a>
+			where the h264 and mjpeg video codec parameters may be modified.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-bottom: 0.06in">
+			Brightness</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Adjusts the brightness of the camera images. Brightness can be
+			adjusted while previews or recordings are in progress. The values
+			range from 0 to 100 (full brightness) with a <b>default value is
+			50</b>.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-bottom: 0.06in">
+			Contrast</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Adjusts the contrast of the camera images. Contrast can be
+			adjusted while previews or recordings are in progress. The values
+			range from -100 to 100 with a <b>default value is 0</b>.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-bottom: 0.06in">
+			Saturation</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Adjusts the saturation of the camera images. Saturation can be
+			adjusted while previews or recordings are in progress. The values
+			range from -100 to 100 with a <b>default value is 0</b>.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="22%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center" style="margin-bottom: 0.06in">
+			Sharpness</p>
+		</td>
+		<td width="78%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" style="margin-bottom: 0.06in">
+			Adjusts the sharpness of the camera images. Sharpness can be
+			adjusted while previews or recordings are in progress. The values
+			range from -100 to 100 with a <b>default value is 0</b>.</p>
+		</td>
+	</tr>
+</table>
+<h3 class="western">Annotation parameters</h3>
+<table width="100%" cellpadding="2" cellspacing="0">
+	<col width="84*"/>
+
+	<col width="172*"/>
+
+	<tr bgcolor="#f5deb3" style="background: #f5deb3" valign="top">
+		<th width="33%" height="1" style="border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0.02in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p>
+			Annotations option</p>
+		</th>
+		<th width="67%" style="border: 1px solid #cccccc; padding: 0.02in"><p>
+			Description</p>
+		</th>
+	</tr>
+	<tr>
+		<td colspan="2" width="100%" valign="top" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="left">
+			<b>Annotations overlayed onto Video output</b></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Show Frame number</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			When checked, the frame number is added to the video output on a
+			separate line.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" height="2" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Show Experiment name</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Not used 
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" height="2" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Overlay text</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Any text entered here is displayed is added to the video output on
+			the first line.</p>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="2" width="100%" height="4" valign="top" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western" align="left">
+			<b>Text Color and Size</b></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Text</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Text color can vary from black through gray levels to white.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Background</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			The background color can be transparent, or a color can be
+			selected to use as the background.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Size</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			The text size can be varied from 6 pixels to 160 pixels.</p>
+		</td>
+	</tr>
+</table>
+<h3 class="western">Dialog box buttons</h3>
+<table width="100%" cellpadding="2" cellspacing="0">
+	<col width="84*"/>
+
+	<col width="172*"/>
+
+	<tr valign="top">
+		<td width="33%" height="1" style="border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0.02in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Help</p>
+		</td>
+		<td width="67%" style="border: 1px solid #cccccc; padding: 0.02in"><p class="western">
+			Displays this help</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Reset</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Resets the camera’s options to default values. 
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Preview prefs...</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Displays the <a href="Video%20Preview.html">Video preview
+			preferences</a> dialog.</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="33%" height="26" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: none; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0in"><p class="western" align="center">
+			Ok</p>
+		</td>
+		<td width="67%" style="border-top: none; border-bottom: 1px solid #cccccc; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0in; padding-bottom: 0.02in; padding-left: 0.02in; padding-right: 0.02in"><p class="western">
+			Closes the dialog.</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; line-height: 100%"><br/>
+
+</p>
+<p class="western" style="margin-bottom: 0in; line-height: 100%"><br/>
+
+</p>
+<p class="western" style="margin-bottom: 0in; line-height: 100%"><br/>
+
+</p>
+</body>
+</html>
