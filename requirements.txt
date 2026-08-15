@@ -1,0 +1,6 @@
+# microLogger Python dependencies
+# numpy must be <2 because picamera2 and opencv-python are compiled against
+# the NumPy 1.x C ABI and will crash at import time with NumPy 2.x.
+numpy<2
+pyqtgraph
+distro
